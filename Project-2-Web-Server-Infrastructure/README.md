@@ -1,13 +1,12 @@
+[← Back to all projects](../README.md)
+
 # Project 2: Linux Web Server Infrastructure
 
-![Platform](https://img.shields.io/badge/Platform-Ubuntu%20Server-orange)
-![Web Server](https://img.shields.io/badge/Web%20Server-Nginx-green)
-![Virtualization](https://img.shields.io/badge/Virtualization-VirtualBox-blue)
-![Status](https://img.shields.io/badge/Status-Implemented-success)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![TLS](https://img.shields.io/badge/HTTPS_%2F_TLS-721412?style=for-the-badge&logo=openssl&logoColor=white) ![UFW](https://img.shields.io/badge/UFW_Firewall-4D4D4D?style=for-the-badge&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash_%2B_Cron-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Status](https://img.shields.io/badge/Status-Implemented-2ea44f?style=for-the-badge)
 
 ## Overview
 
-This project expands the Linux company environment from **Project 1** into a small web-server infrastructure for a fictional company, **Musterfirma GmbH**.
+This project expands the Linux company environment from **[Project 1](../Project-1-Linux-Company-Environment/)** into a small web-server infrastructure for a fictional company, **Musterfirma GmbH**.
 
 The goal was to configure an Ubuntu Server virtual machine that can host multiple websites, provide HTTPS access, restrict incoming network traffic, support secure remote administration, and create scheduled backups.
 
@@ -51,7 +50,7 @@ flowchart TB
     NG --> SITE2
     CR --> BK
     BK --> ARC
-    BK -->|Archives| NG
+    NG -.->|/var/www + /etc/nginx| BK
 ```
 
 ### VirtualBox port forwarding
@@ -237,14 +236,10 @@ These troubleshooting steps helped reinforce the relationship between Linux perm
 
 ```text
 Project-2-Web-Server-Infrastructure/
-├── README.md
-├── screenshots/
-├── diagrams/
-├── configurations/
-└── backup/
+└── README.md   ← this document
 ```
 
-Only sanitized configuration examples and documentation should be stored in this repository. Do not upload private keys, passwords, SSH private-key files, or actual backup archives.
+Sanitized configuration examples (Nginx server block, backup script, Cron file) and screenshots are planned additions. Private keys, passwords, SSH private-key files and real backup archives are intentionally never uploaded.
 
 ## Skills Practiced
 
