@@ -8,6 +8,14 @@
   A hands-on homelab focused on Linux system administration, networking, infrastructure and security.
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Security-UFW_%7C_TLS_%7C_SSH-721412?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security">
+</p>
+
 ---
 
 ## `$ whoami`
@@ -24,7 +32,10 @@ My long-term objective is to develop the technical foundation required for a **F
 
 ## `$ ls ./projects`
 
-### 01 / Linux Company Environment
+### 01 / Linux Company Environment &nbsp; ![Completed](https://img.shields.io/badge/-Completed-2ea44f?style=flat-square)
+
+<a href="./Project-1-Linux-Company-Environment/"><img src="assets/project-banner.svg" alt="Project 01 banner" width="100%"></a>
+
 
 <sub>LINUX ADMINISTRATION · USER MANAGEMENT · SSH · WEB SERVICES</sub>
 
@@ -39,11 +50,11 @@ The objective was to establish the foundations of a Linux-based IT environment, 
 - SSH remote administration
 - Nginx web server deployment
 
-[→ Explore Project 01](./Project-1-Linux-Company-Environment/)
+**[→ Explore Project 01](./Project-1-Linux-Company-Environment/)**
 
 ---
 
-### 02 / Linux Web Server Infrastructure
+### 02 / Linux Web Server Infrastructure &nbsp; ![Implemented](https://img.shields.io/badge/-Implemented-2ea44f?style=flat-square)
 
 <sub>WEB HOSTING · NETWORK SECURITY · AUTOMATION · BACKUP & RECOVERY</sub>
 
@@ -60,7 +71,7 @@ The objective was to host multiple websites while introducing encryption, networ
 - Cron scheduling and logging
 - Backup extraction and recovery testing
 
-[→ Explore Project 02](./Project-2-Web-Server-Infrastructure/)
+**[→ Explore Project 02](./Project-2-Web-Server-Infrastructure/)**
 
 ---
 
