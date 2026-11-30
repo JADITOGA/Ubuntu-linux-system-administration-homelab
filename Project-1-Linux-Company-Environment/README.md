@@ -1,6 +1,10 @@
-![Linux System Administration Home Lab](assets/project-banner.svg)
+![Linux System Administration Home Lab](../assets/project-banner.svg)
+
+[← Back to all projects](../README.md)
 
 # Linux System Administration Home Lab
+
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) ![SSH](https://img.shields.io/badge/SSH_%2F_SCP-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white) ![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge)
 
 **Ubuntu Server · Oracle VirtualBox · Linux Permissions · SSH · SCP · Networking**
 
@@ -14,7 +18,7 @@ I wanted each technical task to answer three questions: **What problem does it s
 
 ## Lab architecture
 
-![Network architecture showing Windows 11 connecting via localhost TCP port 2222 through VirtualBox NAT to Ubuntu SSH port 22](assets/network-architecture.svg)
+![Network architecture showing Windows 11 connecting via localhost TCP port 2222 through VirtualBox NAT to Ubuntu SSH port 22](../assets/network-architecture.svg)
 
 | Component | Configuration |
 |---|---|
@@ -40,7 +44,7 @@ Musterfirma GmbH needs a shared directory for its IT team. Employees outside tha
 - Configured `/srv/it-share` with owner `root`, group `it-team`, and mode `2770`.
 - Used the setgid directory bit so new files and directories inherit the team group, where applicable.
 
-![Access control matrix for four fictional employees](assets/access-control.svg)
+![Access control matrix for four fictional employees](../assets/access-control.svg)
 
 ### How I verified it
 
@@ -108,7 +112,7 @@ My first SCP attempt produced an **access denied** error. I traced it to a missi
 
 ## My troubleshooting method
 
-![Six-step troubleshooting workflow](assets/troubleshooting-workflow.svg)
+![Six-step troubleshooting workflow](../assets/troubleshooting-workflow.svg)
 
 | Problem observed | Evidence / analysis | Targeted correction | Verification |
 |---|---|---|---|
@@ -142,18 +146,20 @@ My process: **observe → inspect → hypothesize → change → verify → docu
 
 ## Screenshots from my actual lab
 
-I plan to add original, redacted evidence here. **These are intentionally placeholders, not fabricated terminal screenshots.**
+These are original captures from my VirtualBox lab (no passwords, keys or private data shown).
 
-| Evidence to capture | Suggested filename |
-|---|---|
-| Employee group membership (`id`, `groups`) | `screenshots/01-users-groups.png` |
-| Share permission details (`ls -ld /srv/it-share`) | `screenshots/02-share-permissions.png` |
-| Successful authorized access and denied unauthorized access | `screenshots/03-access-tests.png` |
-| VirtualBox NAT SSH port-forwarding rule | `screenshots/04-nat-forwarding.png` |
-| Successful SSH session from Windows | `screenshots/05-ssh-session.png` |
-| SCP transfer and destination verification | `screenshots/06-scp-transfer.png` |
+**SSH session from Windows PowerShell to Ubuntu Server (via NAT port 2222)**
 
-**Privacy note:** Before publishing, I will remove passwords, private keys, tokens, or any private information I do not want public. The network diagram uses lab-only/local addresses.
+![SSH connection from Windows PowerShell to Ubuntu Server](screenshots/02-ssh-conection.png)
+
+**Linux permissions on the shared IT directory**
+
+![Linux permissions on /srv/it-share](screenshots/01-linux-permissions.png.png)
+
+**SCP file transfer from Windows to Ubuntu**
+
+![SCP file transfer completed at 100%](screenshots/03-scp-file-transfer.png.png)
+
 
 ## Reflection: What changed in how I approach IT
 
@@ -163,7 +169,9 @@ The failed attempts were especially valuable. They taught me to look for the exa
 
 ## Next project
 
-**Project 2: Nginx Web Server** — deploying a website on Ubuntu Server, configuring HTTP access through VirtualBox NAT, separating HTML and CSS, and learning log-based troubleshooting.
+**[Project 02: Linux Web Server Infrastructure →](../Project-2-Web-Server-Infrastructure/)**
+
+Expands this environment into a small web-server infrastructure for Musterfirma GmbH: Nginx virtual hosting, HTTPS with TLS, UFW firewall rules, SSH key-only authentication, and automated Bash/Cron backups with a recovery test.
 
 ---
 
